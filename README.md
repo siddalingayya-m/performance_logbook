@@ -21,9 +21,9 @@ A paid-media team makes dozens of changes a week: budgets, bids, keywords, creat
 - **🏁 Scoreboard:** win rate overall and by category, owner and channel; due today, this week and overdue; the biggest wins.
 - **🗓️ This Week:** each owner's checkpoints, with a tick box that records the review.
 
-| Checkpoint reminder (preview) | This Week |
+| Reminder, follow-up and Monday digest in Discord | This Week |
 |---|---|
-| ![Reminder message](docs/reminder.png) | ![This Week tab](docs/this-week.png) |
+| ![Reminder, follow-up and digest posted in Discord](docs/discord.png) | ![This Week tab](docs/this-week.png) |
 
 ### A reminder, as the bot sends it
 ```text
