@@ -2,7 +2,7 @@
 
 **Every campaign change logged with a hypothesis and one metric to judge it by. A bot then makes sure each one gets reviewed on time and ends as a win, a loss or no change.**
 
-Try it: **[View the sheet](https://docs.google.com/spreadsheets/d/1QeNobBQf9dG_kRF0U2MAUgWHAvOUx6UvZgAiei-HbkA/edit?usp=sharing)** · **[Make your own copy](https://docs.google.com/spreadsheets/d/1QeNobBQf9dG_kRF0U2MAUgWHAvOUx6UvZgAiei-HbkA/copy)** · Works without login · All data is made up
+Live demo: **[performance-logbook.vercel.app](https://performance-logbook.vercel.app)** · Try it: **[View the sheet](https://docs.google.com/spreadsheets/d/1QeNobBQf9dG_kRF0U2MAUgWHAvOUx6UvZgAiei-HbkA/edit?usp=sharing)** · **[Make your own copy](https://docs.google.com/spreadsheets/d/1QeNobBQf9dG_kRF0U2MAUgWHAvOUx6UvZgAiei-HbkA/copy)** · Works without login · All data is made up
 
 ![Scoreboard: win rate, due and overdue checkpoints, win rate by category, biggest wins](docs/scoreboard.png)
 

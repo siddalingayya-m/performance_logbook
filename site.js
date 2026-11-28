@@ -52,7 +52,7 @@
         .replace(/\[([^\]]+)\]\((https:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
         .replace(/@(Exec \d|Lead \d)/g, '<span class="mention">@$1</span>');
     });
-    return html.replace(/\n{3,}/g, '\n\n');
+    return html.replace(/<\/pre>\n+/g, '<\/pre>').replace(/\n{3,}/g, '\n\n');
   }
   var TAG = { reminder: ['reminder', 'Due today'], follow: ['follow', 'Follow-up'], digest: ['digest', 'Monday digest'] };
   var AV = { reminder: '📒', follow: '⏰', digest: '🗓️' };
